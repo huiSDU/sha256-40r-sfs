@@ -1,4 +1,4 @@
-# SHA-256 40 轮 SFS 碰撞消息对
+# Semi-Free-Start Collision Pair for 40-Round SHA-256
 
 **M₁**
 
@@ -18,4 +18,4 @@ d239c3ab 8ee934df e6bf109b 672537d9
 5207cccf f28ef7ab 1bdd1178 34e3954a
 ```
 
-[查看完整报告（中文）](https://sduciphermind.github.io/CiphermindCryptanalysis/report.html?id=sha256-40r-sfs&lang=zh)
+[Read the full report (in Chinese)](https://sduciphermind.github.io/CiphermindCryptanalysis/report.html?id=sha256-40r-sfs&lang=zh)
